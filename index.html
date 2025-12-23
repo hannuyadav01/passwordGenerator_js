@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel = "stylesheet" href="style.css">
+</head>
+<body>
+<div id="mainDiv">
+  <h1>Generate Random Password</h1>
+  <label>Select Length of Password : </label>
+  <input type="number" min ='1' value = '10' id="lengthpswd"><br>
+
+  <input type="checkbox" id="lowerCase" class="check">
+<label for="lowerCase">LowerCase</label>
+
+<input type="checkbox" id="upperCase" class="check">
+<label for="upperCase">UpperCase</label>
+
+<input type="checkbox" id="number" class="check">
+<label for="number">Number</label>
+
+<input type="checkbox" id="symbol" class="check">
+<label for="symbol">Symbol</label>
+<br>
+
+<button type="button" id="button" onclick="generatePasswordHandler()">Generate</button>
+
+  <p id="para"></p>
+</div>
+ 
+   
+   
+    <script src = "index.js"></script>
+</body>
+</html>
